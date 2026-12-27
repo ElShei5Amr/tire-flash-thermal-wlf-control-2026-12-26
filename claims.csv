@@ -1,0 +1,24 @@
+text,file,row,column,scale,kind
+cell:Tyre/As assumed:1,data/results.csv,case=as assumed,fixed_m,,simulated
+cell:Tyre/As assumed:2,data/results.csv,case=as assumed,heat_m,,simulated
+cell:Tyre/As assumed:3,data/results.csv,case=as assumed,gain_pct,,simulated
+cell:Tyre/Without the grip loss above 142 °C:1,data/results.csv,case=without the grip loss above 142 C,fixed_m,,simulated
+cell:Tyre/Without the grip loss above 142 °C:2,data/results.csv,case=without the grip loss above 142 C,heat_m,,simulated
+cell:Tyre/Without the grip loss above 142 °C:3,data/results.csv,case=without the grip loss above 142 C,gain_pct,,simulated
+cell:Tyre/Without the surface damage above 132 °C:1,data/results.csv,case=without the surface damage above 132 C,fixed_m,,simulated
+cell:Tyre/Without the surface damage above 132 °C:2,data/results.csv,case=without the surface damage above 132 C,heat_m,,simulated
+cell:Tyre/Without the surface damage above 132 °C:3,data/results.csv,case=without the surface damage above 132 C,gain_pct,,simulated
+cell:Tyre/Without either:1,data/results.csv,case=without either,fixed_m,,simulated
+cell:Tyre/Without either:2,data/results.csv,case=without either,heat_m,,simulated
+cell:Tyre/Without either:3,data/results.csv,case=without either,gain_pct,,simulated
+"4.85%, and",data/results.csv,case=as assumed,fixed_slip_target_pct,,simulated
+293 °C,data/results.csv,case=without either,fixed_surface_C,,simulated
+1731 m,data/first_version_tests.csv,"measured=distance (m);change=the fixed slip target is 4.85%, not 10.5 to 12.5%",ordinary,,simulated
+1726 m,data/first_version_tests.csv,"measured=distance (m);change=the fixed slip target is 4.85%, not 10.5 to 12.5%",new,,simulated
+0.001 percentage,data/checks.csv,,gain_2ms_pct-gain_1ms_pct,,limit
+119 m against,data/slip_sweep.csv,slip_target_pct=5.0 minus slip_target_pct=10.5,distance_m,,simulated
+10.5 to,775fd8c:matlab/run_virtual_test.m,kappa_target = 0.105;,0.105,100,input
+12.5%,775fd8c:matlab/run_virtual_test.m,kappa_target = 0.125;,0.125,100,input
+3.8 s,775fd8c:matlab/run_virtual_test.m,round(3.8 / dt),3.8,,input
+6.0 s,775fd8c:matlab/run_virtual_test.m,t_sector = 6.0;,6.0,,input
+14.27 km/h,775fd8c:README.md,+14.27,14.27,,input

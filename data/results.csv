@@ -1,0 +1,5 @@
+case,fixed_m,heat_m,gain_pct,fixed_slip_target_pct,fixed_mean_slip_pct,heat_mean_slip_pct,fixed_surface_C,heat_surface_C,fixed_damage_pct,heat_damage_pct,fixed_end_kmh,heat_end_kmh
+as assumed,1742.1,1755.4,0.76,4.85,6.11,6.68,139.5,135.2,0.5,0.1,167.9,169.1
+without the grip loss above 142 C,1748.5,1765.8,0.99,4.94,6.16,7.08,156.7,147.8,3.8,2.0,169.2,170.6
+without the surface damage above 132 C,1742.8,1755.5,0.73,5.00,6.19,6.70,140.3,135.3,0.0,0.0,167.9,169.1
+without either,1804.5,1804.7,0.01,12.82,11.79,11.74,293.1,293.3,0.0,0.0,175.8,175.8

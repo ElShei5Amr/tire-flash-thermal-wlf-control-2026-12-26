@@ -1,0 +1,5 @@
+case,fixed_2ms_m,fixed_1ms_m,heat_2ms_m,heat_1ms_m,gain_2ms_pct,gain_1ms_pct
+as assumed,1742.18,1742.14,1755.47,1755.44,0.763,0.764
+without the grip loss above 142 C,1748.49,1748.46,1765.80,1765.77,0.990,0.990
+without the surface damage above 132 C,1742.89,1742.84,1755.54,1755.50,0.726,0.727
+without either,1804.52,1804.50,1804.69,1804.68,0.009,0.010

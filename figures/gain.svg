@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 226" width="760" height="226" role="img" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title>The gain comes from two curves that nobody measured</title>
+<rect width="760" height="226" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">The gain comes from two curves that nobody measured</text>
+<text x="20.0" y="52.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Extra distance from the heat-aware controller over a fixed slip target, both tuned, simulated</text>
+<text x="278.0" y="102.4" font-size="13" fill="#191919" text-anchor="end" font-weight="400">As assumed</text>
+<path d="M290.0,88 h287.7 q4,0 4,4 v12 q0,4 -4,4 h-287.7 z" fill="#257de0"/>
+<text x="588.7" y="102.4" font-size="13" fill="#191919" text-anchor="start" font-weight="400">+0.76%</text>
+<text x="278.0" y="134.4" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Without the grip loss above 142 C</text>
+<path d="M290.0,120 h376.0 q4,0 4,4 v12 q0,4 -4,4 h-376.0 z" fill="#257de0"/>
+<text x="677.0" y="134.4" font-size="13" fill="#191919" text-anchor="start" font-weight="400">+0.99%</text>
+<text x="278.0" y="166.4" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Without the surface damage above 132 C</text>
+<path d="M290.0,152 h276.2 q4,0 4,4 v12 q0,4 -4,4 h-276.2 z" fill="#257de0"/>
+<text x="577.2" y="166.4" font-size="13" fill="#191919" text-anchor="start" font-weight="400">+0.73%</text>
+<text x="278.0" y="198.4" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Without either</text>
+<path d="M290.0,184 h1.9 q1.919191919191917,0 1.919191919191917,1.919191919191917 v16.161616161616166 q0,1.919191919191917 -1.919191919191917,1.919191919191917 h-1.9 z" fill="#257de0"/>
+<text x="300.8" y="198.4" font-size="13" fill="#191919" text-anchor="start" font-weight="400">+0.01%</text>
+<line x1="290.0" y1="82.0" x2="290.0" y2="210.0" stroke="#666666" stroke-width="1.0"/>
+</svg>

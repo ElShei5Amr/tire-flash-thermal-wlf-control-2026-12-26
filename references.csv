@@ -1,0 +1,4 @@
+id,authors,title,where,year,supports
+10.1080/00423114.2018.1484147,Georgios Mavros,A thermo-frictional tyre model including the effect of flash temperature,Vehicle System Dynamics 57(5): 721-751,2018,flash temperature matters for tyre friction
+10.1063/5.0293616,B. N. J. Persson; R. Xu,"Rubber friction: Theory, mechanisms, and challenges",The Journal of Chemical Physics 163(14): 141001,2025,rubber friction depends on sliding speed and temperature
+https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_19_-_2026-06-25.pdf,FIA,"2026 Formula 1 Regulations, Section C: Technical","Issue 19, 25 June 2026",2026,what the rules allow (C9.1.2)
